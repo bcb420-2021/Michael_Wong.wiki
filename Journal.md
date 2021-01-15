@@ -25,4 +25,5 @@ This is my journal entry for week 1's task to set up my account.
 * https://bcb420-2021.github.io/General_course_prep/
 * https://bcb420-2021.github.io/R_basics/
 * https://bcb420-2021.github.io/Bioinfo_Basics/
+* https://www.docker.com/products/docker-desktop
 
