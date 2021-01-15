@@ -1,7 +1,7 @@
 ## 1.1 Course and repo set up
 This is my journal entry for week 1's task to set up my account.
 
-## Time
+### Time
 * Estimated: 1 hour
 * Time taken: 1 hour
 
@@ -17,6 +17,8 @@ This is my journal entry for week 1's task to set up my account.
 ### Conclusion
 
 * Completed setup of my repo for the course and gained an overview of course content
+* Reviewed expectations and plagiarism
+* Reviewed concepts on Docker
 
 ### References
 * https://bcb420-2021.github.io/General_course_prep/
