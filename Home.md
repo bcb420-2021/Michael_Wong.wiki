@@ -4,5 +4,3 @@ I'm Michael Wong. I'm a 4th year studying Bioinformatics. You can reach me at mi
 
 ## Journal Entries
 * [Course/repo set up](https://github.com/bcb420-2021/Michael_Wong/wiki/Journal#11-course-and-repo-set-up)
-
-{{CC-BY}}
