@@ -1,3 +1,4 @@
+# 1.1 Course and repo set up
 This is my journal entry for week 1's task to set up my account.
 
 ## Objective
@@ -11,5 +12,5 @@ This is my journal entry for week 1's task to set up my account.
 
 ## Conclusion
 
-* Completed setup of my course 
+* Completed setup of my repo for the course
 
