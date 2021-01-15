@@ -14,7 +14,7 @@ This is my journal entry for week 1's task to set up my account.
 * Read through the links provided and note down key concepts
 * Install Docker and run the following `risserlin/bcb420-base-image:winter2021` image from docker hub
 
-### Conclusion
+### Results
 
 * Completed setup of my repo for the course and gained an overview of course content
 * Reviewed expectations and plagiarism
