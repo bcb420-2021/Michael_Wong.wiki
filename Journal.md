@@ -77,9 +77,10 @@ This is my journal regarding assignment 1.
 * It makes use of the RESTful API for the CellBase database and allows you to query for biological information
 * The database can be found here http://docs.opencb.org/display/cellbase/CellBase+Home
 * The database sources include the 1000 genomes project, Ensembl, Ensembl Motif features, DGidb, Uniprot, etc... for categories like protein, variation, regulatory, etc... The full list can be found here: http://docs.opencb.org/display/cellbase/Data+sources+and+species
-* CellbaseR was published in 2020. The package was last updated in 2019. It can be found here: https://github.com/melsiddieg/cellbaseR and here: https://bioconductor.org/packages/release/bioc/html/cellbaseR.html
-* The data is provided through a RESTful API. You can follow the format provided here https://github.com/opencb/cellbase/wiki/RESTful-web-services
-* For annotations you can find it here http://docs.opencb.org/display/cellbase/Variant+Annotation
+* CellbaseR was published in 2020. The package was last updated in 2019. It can be found here (github): https://github.com/melsiddieg/cellbaseR and here (bioconductor): https://bioconductor.org/packages/release/bioc/html/cellbaseR.html
+* The data is provided through a RESTful API. You can follow the format for the RESTful API here https://github.com/opencb/cellbase/wiki/RESTful-web-services
+* For annotations you can find more details here http://docs.opencb.org/display/cellbase/Variant+Annotation
+* The format for the annotations file is VCF (text file) and more details can be found here https://bioconductor.org/packages/release/bioc/html/cellbaseR.html 
 
 ### Conclusion
 * The CellBaseR package provides a convenient way to access data through RESTful APIs. It contains data sources and annotations from a wide variety of sources and for over 40 species.
