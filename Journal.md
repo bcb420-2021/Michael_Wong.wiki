@@ -36,7 +36,7 @@ This is my journal regarding assignment 1.
 * Estimated: 12 hours
 * Actual: 10 hours
 ### Objective
-* Pick a GEO data set of interest to process to clean, normalize and intepret
+* Pick a GEO data set of interest to process to clean, normalize and interpret
 
 ### Procedure
 * I picked the data set GSE144736 which contains the data from an experiment to investigate microdeletions and microduplications of the 16p11.2 chromosomal locus and the effects on neurodevelopmental disorders and reciprocal physiological conditions. After reading the paper and importing the data set, I found out that data set contained data that was already cleaned and normalized. Seeing that I wasn't able to practice data cleaning and normalization, I decided to use a different data set.
@@ -63,3 +63,28 @@ This is my journal regarding assignment 1.
 ### References
 * Lewis, E.M.A., Meganathan, K., Baldridge, D. et al. Cellular and molecular characterization of multiplex autism in human induced pluripotent stem cell-derived neurons. Molecular Autism 10, 51 (2019). https://doi.org/10.1186/s13229-019-0306-0
 * Robinson, M.D., Oshlack, A. A scaling normalization method for differential expression analysis of RNA-seq data. Genome Biol 11, R25 (2010). https://doi.org/10.1186/gb-2010-11-3-r25
+
+## 3.1 Annotation Resources
+### Time
+* Estimated: 30 min
+* Time taken: 45 min
+### Objective
+* Find a R package used for accessing annotation resources or databases
+### Procedure
+* Look up R packages used for accessing annotation resources or databases on Google
+### Results
+* CellBaseR is a R package found here https://www.bioconductor.org/packages/release/bioc/vignettes/cellbaseR/inst/doc/cellbaseR.html#introduction-to-cellbaser
+* It makes use of the RESTful API for the CellBase database and allows you to query for biological information
+* The database can be found here http://docs.opencb.org/display/cellbase/CellBase+Home
+* The database sources include the 1000 genomes project, Ensembl, Ensembl Motif features, DGidb, Uniprot, etc... for categories like protein, variation, regulatory, etc... The full list can be found here: http://docs.opencb.org/display/cellbase/Data+sources+and+species
+* CellbaseR was published in 2020. The package was last updated in 2019. It can be found here: https://github.com/melsiddieg/cellbaseR and here: https://bioconductor.org/packages/release/bioc/html/cellbaseR.html
+* The data is provided through a RESTful API. You can follow the format provided here https://github.com/opencb/cellbase/wiki/RESTful-web-services
+* For annotations you can find it here http://docs.opencb.org/display/cellbase/Variant+Annotation
+
+### Conclusion
+* The CellBaseR package provides a convenient way to access data through RESTful APIs. It contains data sources and annotations from a wide variety of sources and for over 40 species.
+
+### References
+* Marta Bleda, Joaquin Tarraga, Alejandro de Maria, Francisco Salavert, Luz Garcia-Alonso, Matilde Celma, Ainoha Martin, Joaquin Dopazo, Ignacio Medina, CellBase, a comprehensive collection of RESTful web services for retrieving relevant biological information from heterogeneous sources, Nucleic Acids Research, Volume 40, Issue W1, 1 July 2012, Pages W609–W614, https://doi.org/10.1093/nar/gks575
+* Abdallah MO (2020). cellbaseR: Querying annotation data from the high performance Cellbase web. R package version 1.14.0, https://github.com/melsiddieg/cellbaseR.
+
