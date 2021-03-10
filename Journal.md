@@ -89,3 +89,27 @@ This is my journal regarding assignment 1.
 * Marta Bleda, Joaquin Tarraga, Alejandro de Maria, Francisco Salavert, Luz Garcia-Alonso, Matilde Celma, Ainoha Martin, Joaquin Dopazo, Ignacio Medina, CellBase, a comprehensive collection of RESTful web services for retrieving relevant biological information from heterogeneous sources, Nucleic Acids Research, Volume 40, Issue W1, 1 July 2012, Pages W609–W614, https://doi.org/10.1093/nar/gks575
 * Abdallah MO (2020). cellbaseR: Querying annotation data from the high performance Cellbase web. R package version 1.14.0, https://github.com/melsiddieg/cellbaseR.
 
+## 4.1 G:Profiler
+### Time
+* Estimated: 30 min
+* Actual: 30min
+### Objective
+* Use the g:Profiler tool and find out what it does.
+### Procedure
+* Copy paste the data provided into the blank box
+* Select parameters
+** Data sources : Reactome, Go biologoical process, and Wiki pathways
+** Multiple hypothesis testing - Benjamini hochberg
+* Inspect results
+### Results
+1 The top term returned by GO was Immune Response. The top term returned by REAC was Immune System. The top term returned by WP was Allograft Rejection
+2 2326 genes are associated with Immune Response, 2116 genes are associated with Immune System and 89 associated with Allograft Rejection.
+3 From our query, 283 genes for Immune Response, 222 genes for Immune System and 33 genes for Allograft Rejection.
+4 Yes it changes the results returned.
+5 I think it is epithelial ovarian cancer due to its effects on the immune system (Gavalas 2011)
+6 It is not found for our query when size is set to 5-200. It is associated with response to stimulus, response to stress and cellular response to stimulus.
+### Conclusion
+* Learned a little about g:Profiler tool and Ovarian cancer.
+### References
+* Gavalas, Nikos G et al. “Immune response in ovarian cancer: how is the immune system involved in prognosis and therapy: potential for treatment utilization.” Clinical & developmental immunology vol. 2010 (2010): 791603. doi:10.1155/2010/791603
+* g:Profiler. (2020, December 15). GProfiler g:GOSt. Retrieved March 9, 2021, from https://biit.cs.ut.ee/gprofiler/gost
