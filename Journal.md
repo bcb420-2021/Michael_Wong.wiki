@@ -136,4 +136,4 @@ This is my journal regarding assignment 1.
 ### Conclusion
 * The assignment showed me how to use several statistical methods to calculate differential gene expression and perform ORA anlaysis
 ### References
-* For full list of references see a2.html
+* For full list of references see [a2.rmd](https://github.com/bcb420-2021/Michael_Wong/blob/main/a2.rmd)
