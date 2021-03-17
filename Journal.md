@@ -113,3 +113,27 @@ This is my journal regarding assignment 1.
 ### References
 * Gavalas, Nikos G et al. “Immune response in ovarian cancer: how is the immune system involved in prognosis and therapy: potential for treatment utilization.” Clinical & developmental immunology vol. 2010 (2010): 791603. doi:10.1155/2010/791603
 * g:Profiler. (2020, December 15). GProfiler g:GOSt. Retrieved March 9, 2021, from https://biit.cs.ut.ee/gprofiler/gost
+
+## 5.1 Assignment 2: Differential Gene expression and Preliminary ORA
+### Time
+* Estimated: 1 day
+* Actual: 2 days
+### Objective
+* Continue work from Assignment 1 by calculating differential gene expression and performing over-representational analysis.
+### Procedure
+* Graph out normalized data using heat maps and use MA plots to understand log2 fold change
+* Design a model and fit the data to the model using Limma
+* Use multiple hypothesis correction on the data
+* Calculate p-values
+* Compare models with different hypothesis
+* Get the upregulated and downregulated genes
+* Go on g:Profiler to perform ORA analysis
+* Interpret the results returned
+### Results
+* There were more geneset hits for downregulated genes than upregulated genes
+* The downregulated genes were related to mitotic processes and cell growth
+* This is consistent with ASD studies
+### Conclusion
+* The assignment showed me how to use several statistical methods to calculate differential gene expression and perform ORA anlaysis
+### References
+* For full list of references see a2.html
