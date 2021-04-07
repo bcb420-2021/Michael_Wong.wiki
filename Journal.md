@@ -137,3 +137,24 @@ This is my journal regarding assignment 1.
 * The assignment showed me how to use several statistical methods to calculate differential gene expression and perform ORA anlaysis
 ### References
 * For full list of references see [a2.rmd](https://github.com/bcb420-2021/Michael_Wong/blob/main/a2.rmd)
+
+## 6.1 Assignment 3: Data set Pathway and Network Analysis
+### Time
+* Estimated: 1 day
+* Actual: 2 days
+### Objective
+* Continue work from Assignment 2 and do non-thresholded gene set enrichment analysis. Compare results with ORA.
+### Procedure
+* Install the GSEA program and run GSEAPreranked process using ranked file produced with A2 results
+* Summarize the enrichment results and compare with the results from A2
+* Install Cytoscape and EnrichmentMap plug in
+* Generate an enrichment map and analyze it
+* Annotate the map and make a publication ready figure
+* Collapse the network and examine themes
+* Interpret results based on papers and other experiments
+### Results
+* The enrichment results highlighted themes and gene sets related to those mentioned in the paper
+### Conclusion
+* The assignment showed me how to use GSEA, Cytoscape and EnrichmentMap
+### References
+* For full list of references see [a3.rmd](https://github.com/bcb420-2021/Michael_Wong/blob/main/a3.rmd)
