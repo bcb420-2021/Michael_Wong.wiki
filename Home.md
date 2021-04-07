@@ -8,3 +8,4 @@ I'm Michael Wong. I'm a 4th year studying Bioinformatics. You can reach me at mi
 * [Homework 1](https://github.com/bcb420-2021/Michael_Wong/wiki/Journal#31-annotation-resources)
 * [Homework 2](https://github.com/bcb420-2021/Michael_Wong/wiki/Journal#41-gprofiler)
 * [Assignment 2](https://github.com/bcb420-2021/Michael_Wong/wiki/Journal#51-assignment-2-differential-gene-expression-and-preliminary-ora)
+* [Assignment 3](https://github.com/bcb420-2021/Michael_Wong/wiki/Journal#61-assignment-3-data-set-pathway-and-network-analysis)
